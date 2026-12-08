@@ -38,7 +38,7 @@ Looking forward to gaining practical industry experience, contributing to real-w
 
 📫 Connect With Me
 
-- LinkedIn: "My LinkedIn Profile" (linkedin.com/in/riya-sonvane-834963374)
+- LinkedIn: "My LinkedIn Profile" (https://linkedin.com/in/riya-sonvane-834963374)
 - GitHub: "My GitHub Profile" (https://github.com/riyasonvane44-sudo)
 
 ---
